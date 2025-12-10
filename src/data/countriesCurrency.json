@@ -1,0 +1,10 @@
+[
+  { "country": "India", "code": "INR", "flag": "in" },
+  { "country": "United States", "code": "USD", "flag": "us" },
+  { "country": "United Kingdom", "code": "GBP", "flag": "gb" },
+  { "country": "European Union", "code": "EUR", "flag": "eu" },
+  { "country": "Japan", "code": "JPY", "flag": "jp" },
+  { "country": "Australia", "code": "AUD", "flag": "au" },
+  { "country": "Canada", "code": "CAD", "flag": "ca" },
+  { "country": "China", "code": "CNY", "flag": "cn" }
+]
